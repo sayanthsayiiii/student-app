@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Student Registration</h2>
+
+<form method="POST" action="/add">
+<input name="name" placeholder="Name">
+<input name="course" placeholder="Course">
+<button>Add</button>
+</form>
+
+<h3>Students:</h3>
+{% for s in students %}
+<p>{{ s.name }} - {{ s.course }}</p>
+{% endfor %}
+
+</body>
+</html>
